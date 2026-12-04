@@ -31,7 +31,7 @@ I'm a 3rd-year Cyber Security undergraduate focusing on **Industrial Control Sys
   Hands-on exposure to enterprise switch configuration (SSH hardening, 802.1Q VLAN segmentation, port security), Active Directory administration (Group Policy, OUs), and Mobile Device Management using SOTI MobiControl and Android Enterprise for Zebra industrial devices.
 
 - **CTFs & Hackathons**  
-  Active CTF participant (**BITSCTF 2026**, **VishwaCTF'26**) and hackathon participant (**Amazon ML Challenge 2026**, **WeForShe Hacker-ramp 2026**, **TechDivathon 2.0**).
+  Active CTF participant (**L3m0n'26**) and hackathon participant (**Amazon ML Challenge 2026**, **WeForShe Hacker-ramp 2026**, **TechDivathon 2.0**).
 
 ---
 
