@@ -14,8 +14,6 @@ I'm a 3rd-year Cyber Security undergraduate focusing on **Industrial Control Sys
 - **[MQTT ICS Vulnerability Assessment](https://github.com/praveenaa-p/mqtt-ics-vulnerability-assessment)**  
   Empirical security testbed evaluating unencrypted MQTT (`TCP 1883`) industrial telemetry pipelines. Measured bidirectional ARP spoofing MITM (`96.7%` success across 30 trials), real-time Scapy/NetfilterQueue payload tampering (`98.6%` of 500 packets modified undetected), and Mosquitto broker DoS degradation across 10–500 concurrent publishers (`9 ms → 310 ms` latency).
 
-- **Sentinel AI**  
-  Hybrid Intrusion Detection System combining machine learning models to classify and detect network-level attacks across monitored traffic.
 
 - **Android Security Research *(Ongoing)***  
   Investigating real-world mobile attack vectors, OS-level security boundaries, and enterprise Android device hardening models.
